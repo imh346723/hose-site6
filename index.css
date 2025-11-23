@@ -1,0 +1,59 @@
+body {
+    font-family: sans-serif;
+}
+header {
+    background-color: lightblue;
+    padding: 10px;
+    font-size: 20px;
+}
+main h1 {
+    background-color: lightblue;
+    color: blue;
+    font-size: 20px
+}
+footer p {
+    background-color: pink;
+    font-size: 20px
+}
+select {
+    padding: 10px;
+    background-color: white;
+    color: royalblue;
+    border-radius: 10px;
+    font-size: 20px;
+    border: 3px solid navy;
+}
+select option {
+    color: white;
+    background-color: navy;
+}
+.pablo {
+    border: 3px solid blue;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: pink;
+}
+.baobab {
+    color: blue;
+    padding: 10px;
+    font-size: 40px;
+}
+.lol {
+    border: 3px solid darkblue;
+    padding: 10px;
+    margin: 10px;
+    text-decoration: 10px
+}
+main h1 {
+    padding: 10px;
+    font-size: 30px;
+    border-radius: 10px;
+}
+main a {
+    font-size: 25px;
+    text-decoration: 1px;
+}
+header img {
+ weigth: 40px;
+ heigth: 40px;
+}
